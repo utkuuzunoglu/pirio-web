@@ -1,0 +1,8 @@
+{
+  "name": "pirio-web",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./public"
+  },
+  "previews": {}
+}

@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://web.pirio.app/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://pirio.app/</loc></url>
+<url><loc>https://pirio.app/urunler</loc></url>
+<url><loc>https://pirio.app/cozumler</loc></url>
+<url><loc>https://pirio.app/kaynaklar</loc></url>
+<url><loc>https://pirio.app/kurumsal</loc></url>
+<url><loc>https://pirio.app/iletisim</loc></url>
+<url><loc>https://pirio.app/eklentiler</loc></url>
+<url><loc>https://pirio.app/vadi</loc></url>
+<url><loc>https://pirio.app/cad-gis</loc></url>
+<url><loc>https://pirio.app/platform</loc></url>
+<url><loc>https://pirio.app/cad-agli</loc></url>
+<url><loc>https://pirio.app/geosuite</loc></url>
+<url><loc>https://pirio.app/aqua</loc></url>
+<url><loc>https://pirio.app/arazi-modeli</loc></url>
+<url><loc>https://pirio.app/veri-aktarimi</loc></url>
+<url><loc>https://pirio.app/saha-ofis</loc></url>
+</urlset>
